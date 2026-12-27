@@ -33,12 +33,12 @@
 
 - `MSN-01` **[sight-sound-walk](https://github.com/SamaySarthakSwain/sight-sound-walk)**  
   <sub>TypeScript · ★ 1</sub>
-- `MSN-02` **[Samay_cv-By-modifysing-cv.tex-file-](https://github.com/SamaySarthakSwain/Samay_cv-By-modifysing-cv.tex-file-)**  
-  <sub>TeX · ★ 1</sub>
-- `MSN-03` **[TrialCV](https://github.com/SamaySarthakSwain/TrialCV)**  
-  <sub>TeX · ★ 1</sub>
-- `MSN-04` **[Portfolio_Trial](https://github.com/SamaySarthakSwain/Portfolio_Trial)**  
-  <sub>CSS · ★ 1</sub>
+- `MSN-02` **[Territory-Grid](https://github.com/SamaySarthakSwain/Territory-Grid)** · Territory Grid - Real-time tactical team-based mobile scavenger hunt Android app and web simulation matrix  
+  <sub>HTML</sub>
+- `MSN-03` **[rare-disease-prediction-USING-ANTIGRAVITY](https://github.com/SamaySarthakSwain/rare-disease-prediction-USING-ANTIGRAVITY)** · End-to-End Biomedical AI Training, Knowledge Graph Learning, Zero-Shot Disease Prediction, and Clinical Differential Ranking  
+  <sub>Python</sub>
+- `MSN-04` **[Gods_Eye_1.0](https://github.com/SamaySarthakSwain/Gods_Eye_1.0)** · God's Eye 1.0 (For India Only)  
+  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
