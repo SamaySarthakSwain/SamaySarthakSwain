@@ -1,0 +1,34 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "singularity",
+  "readmeSha": "75645753fb83ab4355a5fabd0d9b9f05d349cbf7",
+  "fields": {
+    "name": "Samay Sarthak Swain",
+    "headline": "AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare & Edge AI.",
+    "location": "Odisha , India",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "samaysarthakswain@gmail.com",
+    "links": [
+      {
+        "id": "linkedin",
+        "value": "https://www.linkedin.com/in/samay-sarthak-swain-b9a277330/"
+      },
+      {
+        "id": "instagram",
+        "value": "https://www.instagram.com/samay_sarthak_swain?knvt=MXE3dWd6bDRueHN4dA=="
+      }
+    ],
+    "sponsorBadge": true,
+    "featured": [
+      "sight-sound-walk",
+      "Samay_cv-By-modifysing-cv.tex-file-",
+      "TrialCV",
+      "Portfolio_Trial"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
