@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Samay Sarthak Swain: AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare &amp; Edge AI. Cinematic title card: a black hole whose accretion disk is drawn from 1,914 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Samay Sarthak Swain: AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare &amp; Edge AI. Cinematic title card: a black hole whose accretion disk is drawn from 1,850 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1,914 contributions in the last 12 months, 365 active days, longest streak 365 days, 5 stars, 4 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1,850 contributions in the last 12 months, 366 active days, longest streak 366 days, 5 stars, 4 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -37,8 +37,6 @@
   <sub>HTML</sub>
 - `MSN-03` **[rare-disease-prediction-USING-ANTIGRAVITY](https://github.com/SamaySarthakSwain/rare-disease-prediction-USING-ANTIGRAVITY)** · End-to-End Biomedical AI Training, Knowledge Graph Learning, Zero-Shot Disease Prediction, and Clinical Differential Ranking  
   <sub>Python</sub>
-- `MSN-04` **[Gods_Eye_1.0](https://github.com/SamaySarthakSwain/Gods_Eye_1.0)** · God's Eye 1.0 (For India Only)  
-  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
