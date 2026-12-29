@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Samay Sarthak Swain: AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare &amp; Edge AI. Cinematic title card: a black hole whose accretion disk is drawn from 1,850 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Samay Sarthak Swain: AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare &amp; Edge AI. Cinematic title card: a black hole whose accretion disk is drawn from 1,852 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1,850 contributions in the last 12 months, 366 active days, longest streak 366 days, 5 stars, 4 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1,852 contributions in the last 12 months, 367 active days, longest streak 367 days, 5 stars, 4 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
