@@ -2,7 +2,7 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "singularity",
-  "readmeSha": "e3be1f33e465f05a836dadbb9347a0dc34a90d61",
+  "readmeSha": "0bb91ff5fff7c9996e9cf72bb4a5ad037b3d2832",
   "fields": {
     "name": "Samay Sarthak Swain",
     "headline": "AI/ML Enthusiast | Multimodal AI | Biomedical Signal Processing | Deep Learning | Exploring Intelligent Healthcare & Edge AI.",
